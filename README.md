@@ -1,5 +1,11 @@
 # CTT Exodus — Apple Escape Kit
 
+
+<!-- payhip-funnel -->
+> **▶ Get CTT Exodus Apple Escape Kit ready to use:** [Buy on Payhip — instant download](https://payhip.com/b/YzcUB?utm_source=github&utm_medium=readme&utm_campaign=ctt-exodus) · Support: amexsimoes@gmail.com
+> Prefer building from source? This repo has you covered — see the install/build docs below.
+<!-- /payhip-funnel -->
+
 **Your data. Your phone. No landlord.**
 
 Apple's moat is not the hardware — it is lock-in: your photos, messages,
